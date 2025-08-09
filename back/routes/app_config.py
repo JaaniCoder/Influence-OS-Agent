@@ -1,0 +1,3 @@
+LINKEDIN_CLIENT_ID = "86n60ivg69p7b0"
+LINKEDIN_CLIENT_SECRET = "WPL_AP1.a1drDJEpANwe89jm.Xg8ByA=="
+LINKEDIN_REDIRECT_URI = "http://localhost:5000/linkedin/callback"
